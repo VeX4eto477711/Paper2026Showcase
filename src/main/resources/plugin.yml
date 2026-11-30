@@ -1,0 +1,13 @@
+name: Paper2026Showcase
+version: '${project.version}'
+main: dev.vex.showcase.Paper2026ShowcasePlugin
+api-version: '1.21.9'
+folia-supported: true
+description: Paper and Folia examples for display entities, item components, dialogs, and sprites.
+authors: [VeX4eto]
+website: https://vex-plugins-site-1.onrender.com/
+commands:
+  showcase:
+    description: Explore the Paper 2026 showcase.
+    usage: /showcase
+    aliases: [p26, modern]
