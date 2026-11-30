@@ -64,13 +64,13 @@ All commands have no permission requirement. `/p26` and `/modern` are aliases fo
 
 ## Project Structure
 
-- `command` — Paper Brigadier command registration and routing.
-- `dialog` — Paper Dialog API and Adventure components.
-- `worldui` — `TextDisplay` and `ItemDisplay` HUD, entity schedulers, and player input events.
-- `items` — Paper item data components.
-- `sprites` — MiniMessage sprite tags, Adventure boss bars, and scheduled previews.
-- `display` — display entities, transformations, and Folia entity schedulers.
-- `util` — persistent data containers and MiniMessage text helpers.
+- `command` - Paper Brigadier command registration and routing.
+- `dialog` - Paper Dialog API and Adventure components.
+- `worldui` - `TextDisplay` and `ItemDisplay` HUD, entity schedulers, and player input events.
+- `items` - Paper item data components.
+- `sprites` - MiniMessage sprite tags, Adventure boss bars, and scheduled previews.
+- `display` - display entities, transformations, and Folia entity schedulers.
+- `util` - persistent data containers and MiniMessage text helpers.
 
 ## Links
 
