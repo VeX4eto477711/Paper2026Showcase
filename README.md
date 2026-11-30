@@ -1,5 +1,6 @@
 # Paper2026Showcase
 
+[![Build](https://github.com/VeX4eto477711/Paper2026Showcase/actions/workflows/build.yml/badge.svg)](https://github.com/VeX4eto477711/Paper2026Showcase/actions/workflows/build.yml)
 [![Java 21](https://img.shields.io/badge/Java-21-blue)](https://openjdk.org/projects/jdk/21/)
 [![Paper 1.21.9–26.3+](https://img.shields.io/badge/Paper-1.21.9%E2%80%9326.3%2B-orange)](https://papermc.io/)
 [![Folia](https://img.shields.io/badge/Folia-supported-6f42c1)](https://papermc.io/software/folia)
