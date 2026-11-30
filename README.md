@@ -76,3 +76,17 @@ All commands have no permission requirement. `/p26` and `/modern` are aliases fo
 - [Source repository](https://github.com/VeX4eto477711/Paper2026Showcase)
 - [Website](https://vex-plugins-site-1.onrender.com/)
 - [Discord](https://discord.gg/yHrpfWvezu)
+
+## More Plugins
+
+Other Minecraft plugins by [VeX4eto](https://vex-plugins-site-1.onrender.com/):
+
+| Plugin | Focus | Download |
+| --- | --- | --- |
+| **VexIcon** | 2D chat sprites, custom heads, and tab icons with no resource pack (`1.21.9–26.3+`) | [SpigotMC](https://www.spigotmc.org/resources/vexicon-2d-chat-emojis-custom-heads-tab-zero-pack-1-21-9-26-3.141070/) |
+| **VexRPG Items** | Custom RPG items with 57 attributes and 15 active spells (`1.21+`) | [SpigotMC](https://www.spigotmc.org/resources/vexrpg-items-57-attributes-15-spells-1-21.141055/) |
+| **VexCombatCore** | Combat tagging and PvP rules manager (`1.21.3–26.3+`) | [Modrinth](https://modrinth.com/plugin/vexcombatcore) · [SpigotMC](https://www.spigotmc.org/resources/vexcombatcore-ultimate-combat-pvp-manager-1-21-3-26-3.140502/) |
+| **UltraAFK** | AFK management and server lag optimizer | [Modrinth](https://modrinth.com/plugin/ultraafk-anti-lag-optimizer) · [SpigotMC](https://www.spigotmc.org/resources/ultraafk-anti-lag-optimizer-9.140188/) |
+| **InfiniteVillagerTrades** | Unlimited villager trades without restock limits | [SpigotMC](https://www.spigotmc.org/resources/infinitevillagertrades.131851/) |
+
+All projects and support links: [Website](https://vex-plugins-site-1.onrender.com/) · [Discord](https://discord.gg/yHrpfWvezu)
